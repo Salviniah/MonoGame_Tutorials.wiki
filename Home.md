@@ -1,1 +1,1 @@
-4. Project. Using List with storing two different variables from different classes in a single object. Never skip this project.
+4. Project. Using List with storing two different variables from different classes in a single object. When you want to use a method from created list you simply cannot use the method. Never skip this project.
